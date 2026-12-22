@@ -1,47 +1,79 @@
+:root {
+  /* global scope */
+  --zblack: rgb(20,20,20); 
+  --zwhite: rgb(250,250,250);
+}
 .main{
 	position: relative;
 	width: 640px;
 	height: 100vh;
 	margin: auto auto;
-	background-color: #505050;
+	/*background-color: #505050;*/
 }
 header{
 	position: absolute;
 	height: 64px;
 	width: 640px;
 	top: 0px;
-	background-color: #c0c0c0;
 }
 header h1{
-	text-align: center	;
+	text-align: left	;
+  color: red;
+  border: var(--zblack) 3px solid;
+	background-color: rgb(100,100,240);
+  margin-bottom: 0px;
+  padding-left: 16px;
 }
-.left_menu{
-	position: fixed;
-  right: 50vh;
-	height: 100vh;
-	width: 128px;
-	background-color: #a0a0a0; /*Originalmente, #a0a0a0*/
-	/*text*/
-	font-size: 10px;
-}
-.left_menu ul{
-	font-size: 14px;
-	list-style-type: none;
-	padding-left: 5px;
-}
-.left_menu ul li{
-	padding: 3px 0px;
 
+/*OPTIONS*/
+.options {
+  list-style-type: none;
+  padding: 0;
+  color: var(--zblack);
+  background-color: var(--zwhite);
+  border: var(--zblack) 3px solid;
 }
+.options li {
+  display: inline-block;
+  font-size: 10px;
+}
+
+/*CONTAINER*/
 .container{
 	position: absolute;
-		top: 64px;
-		left: 80px;
+	top: 64px;
+	left: 80px;
 	height: 1000px;
 	width: 560px;
 }
 .container ul{
 	list-style-type: none;
+}
+
+/*MENU*/
+.left_menu{
+	position: fixed;
+	height: 99vh;
+	width: 128px;
+  right: 50vh;
+	background-color: var(--zwhite); /*Originalmente, #a0a0a0*/
+  border: rgb(20,20,20) 3px solid;
+	/*text*/
+	font-size: 13px;
+}
+.left_menu ul{
+	list-style-type: none;
+	padding-left: 5px;
+}
+.left_menu ul li{
+	padding: 3px 0px;
+  color: var(--zblack);
+}
+.left_menu h3 {
+  text-align: left;
+  color: var(--zblack);
+  margin-left: 8px;
+  margin-top: 32px;
 }
 
 a {
